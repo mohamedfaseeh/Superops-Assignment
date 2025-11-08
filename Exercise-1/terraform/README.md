@@ -457,6 +457,8 @@ This confirms automatic failover.
 
 ![image alt](https://github.com/mohamedfaseeh/Superops-Img/blob/a391cc6615680dc2db5dba68a724005745ec8a7b/AWS.png)
 
+![image alt](https://github.com/mohamedfaseeh/Superops-Img/blob/15b9a044cc5b90754ae10b882b06eac409e8dbc7/OP.jpg)
+
 ---
 **What I Liked About My Solution**
 
