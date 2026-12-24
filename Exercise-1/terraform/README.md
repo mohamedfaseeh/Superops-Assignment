@@ -399,7 +399,7 @@ terraform plan -var "ssh_public_key=$(Get-Content $env:USERPROFILE\.ssh\id_rsa.p
 
 Terraform will show you all resources it’s going to create.
 
-![image alt](https://github.com/mohamedfaseeh/Superops-Img/blob/a391cc6615680dc2db5dba68a724005745ec8a7b/Tf%20plan.png)
+<img width="1349" height="730" alt="image" src="https://github.com/user-attachments/assets/d3ec3949-65d8-4006-9776-a9223815f97d" />
 
 ---
 
@@ -417,7 +417,7 @@ At the end, it prints the ALB DNS name, for example:
 alb_dns = "tf-alb-914652170.us-east-1.elb.amazonaws.com/"
 ```
 
-![image alt](https://github.com/mohamedfaseeh/Superops-Img/blob/a391cc6615680dc2db5dba68a724005745ec8a7b/Tf%20apply.jpg)
+<img width="1366" height="726" alt="image" src="https://github.com/user-attachments/assets/bf557e4f-a25f-4936-bccd-0ed8d9f82bba" />
 
 ---
 
@@ -455,9 +455,9 @@ This confirms automatic failover.
 
 ---
 
-![image alt](https://github.com/mohamedfaseeh/Superops-Img/blob/a391cc6615680dc2db5dba68a724005745ec8a7b/AWS.png)
+<img width="2732" height="2171" alt="image" src="https://github.com/user-attachments/assets/9cc3e31a-22d9-4fdc-bf80-86d7deac6530" />
 
-![image alt](https://github.com/mohamedfaseeh/Superops-Img/blob/15b9a044cc5b90754ae10b882b06eac409e8dbc7/OP.jpg)
+<img width="2732" height="620" alt="image" src="https://github.com/user-attachments/assets/4ddfd951-e1df-4b22-a2a1-bbd8fdd583a1" />
 
 ---
 **What I Liked About My Solution**
