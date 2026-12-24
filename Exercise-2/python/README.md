@@ -191,7 +191,8 @@ SecretAccessKey: *****
 ```
 
 ---
-![image alt](https://github.com/mohamedfaseeh/Superops-Img/blob/fea4fbe9e162eb300dee4a0b2751f8b81fe8f62c/Py2.2.jpg)
+
+<img width="504" height="270" alt="image" src="https://github.com/user-attachments/assets/68c0b463-b648-4d62-8a65-c548c43208c5" />
 
 ---
 
